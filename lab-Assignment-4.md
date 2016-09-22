@@ -3,9 +3,12 @@
 ## Create an android app using any api 
 
 THE WEATHER APP 
+
+
 USED API : OPENWEATHER API 
 
 APP VIEWS :
+
 1)LOGIN VIEW 
 2)TEMPARATURE PAGE VIEW 
 
