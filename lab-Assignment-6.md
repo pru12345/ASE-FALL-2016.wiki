@@ -11,8 +11,7 @@ If the user choose the pic from camera,he can take a picture and if he saves it,
 
 ![](https://github.com/pru12345/ASE-FALL-2016/blob/master/lab6/denstination/Screenshot_2016-10-05-20-47-36-198_android.com.camadd.png)
 
-![](https://github.com/pru12345/ASE-FALL-2016/blob/master/lab6/denstination/Screenshot_2016-10-05-20-48-20-
-090_android.com.camadd.png)
+![](https://github.com/pru12345/ASE-FALL-2016/blob/master/lab6/denstination/Screenshot_2016-10-05-20-48-20-090_android.com.camadd.png)
 
 ![](https://github.com/pru12345/ASE-FALL-2016/blob/master/lab6/denstination/Screenshot_2016-10-05-20-48-58-174_android.com.camadd.png)
 
