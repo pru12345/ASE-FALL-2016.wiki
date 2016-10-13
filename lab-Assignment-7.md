@@ -15,7 +15,7 @@ case 1
 case 2 
 ![](https://github.com/pru12345/ASE-FALL-2016/blob/master/lab7/documentation/Screenshot_2016-10-13-00-33-59-692_com.ionicframework.newapp359197.png)
 case 3 
-https://github.com/pru12345/ASE-FALL-2016/blob/master/lab7/documentation/Screenshot_2016-10-13-00-34-21-347_com.ionicframework.newapp359197.png
+![](https://github.com/pru12345/ASE-FALL-2016/blob/master/lab7/documentation/Screenshot_2016-10-13-00-34-21-347_com.ionicframework.newapp359197.png)
 
 Test results of yslow performance test 
 
