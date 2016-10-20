@@ -1,7 +1,8 @@
-Assignment 8 
+# Assignment 8 
 
-a)Create 2 services in server and use them in your application . 
-b)use testcases to test your services . 
+## a)Create 2 services in server and use them in your application . 
+
+## b)use testcases to test your services . 
 
 Here I implemented the application to convert cm to foot and inches .Below is the screenshot for extracted json data from java server lets.
 
