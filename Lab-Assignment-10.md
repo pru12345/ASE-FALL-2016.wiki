@@ -37,6 +37,7 @@ updating user details
 
 application deployment in amazon aws 
 
+![](https://github.com/pru12345/ASE-FALL-2016/blob/master/lab%2010/documentation/khlkj.PNG)
 
 
 
